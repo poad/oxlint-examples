@@ -24,9 +24,11 @@ minimumReleaseAgeExclude:
   - '@solidjs/signals@2.0.4'
   - '@solidjs/web@2.0.4'
   - solid-js@2.0.4
+  - cross-spawn@7.1.0
 
 overrides:
   '@solidjs/compiler': 2.0.2
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   glob@>=9.0.0 <=14.0.1: ^14.0.2
   minimatch@<11.0.1: ^11.0.1
   semver: '>=7'
