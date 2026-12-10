@@ -15,7 +15,7 @@ blockExoticSubdeps: true
 minimumReleaseAge: 10080 # 7 days in minutes
 
 minimumReleaseAgeExclude:
-  - pnpm@12.28.0
+  - pnpm@12.29.0
   - node@26.15.0
  
   - '@solidjs/signals@2.0.5'
@@ -34,12 +34,9 @@ minimumReleaseAgeExclude:
   - next@16.5.1
 
 overrides:
-  '@solidjs/compiler': 2.0.2
-  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
-  glob@>=9.0.0 <=14.0.1: ^14.0.2
-  minimatch@<11.0.1: ^11.0.1
-  minimatch@>=11.0.6 <=11.0.9: ^11.0.10
+  glob@<=14.0.5: ^14.0.6
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=7.4.0 <=11.0.7: ^11.0.8
   semver: '>=7'
-  seroval@<=1.6.2: ^1.6.3
 
 trustPolicy: no-downgrade
